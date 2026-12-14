@@ -23,6 +23,17 @@ class Product extends Model
      */
     public const LOW_STOCK = 5;
 
+    protected $fillable = [
+    'name',
+    'slug',
+    'category',
+    'price',
+    'stock',
+    'description',
+    'is_featured',
+    ];
+
+
     // CATATAN KELAS: $fillable sengaja belum diisi.
     // Pada bagian Create, mahasiswa akan menemui MassAssignmentException
     // lalu memperbaikinya di sini.
